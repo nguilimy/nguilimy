@@ -1,4 +1,4 @@
-# Hi, I'm Nguilimy 👋
+# Hi, I'm Nguilimy 
 
 I’m a frontend developer who likes building clean, simple, and useful web apps.
 
