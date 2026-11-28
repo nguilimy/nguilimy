@@ -1,5 +1,5 @@
 # 💫 About Me:
-Name: Hamid<br>GitHub: nguilimy<br>Title: Computer Science & Data Science Student | Mobile App & Data Builder<br>Location: Kigali, Rwanda<br>Education: Kigali Independent University (ULK)
+Name: Hamid Ahmat Brahim<br>GitHub: nguilimy<br>Title: Computer Science & Data Science Student | Mobile App & Data Builder<br>Location: Kigali, Rwanda<br>Education: Kigali Independent University (ULK)
 
 
 ## 🌐 Socials:
